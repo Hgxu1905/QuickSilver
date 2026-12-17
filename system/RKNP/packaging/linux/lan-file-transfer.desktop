@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=LAN File Transfer
+Comment=Local Network File Transfer
+Exec=lan-file-transfer
+Terminal=false
+Categories=Network;Utility;
